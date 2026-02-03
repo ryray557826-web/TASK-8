@@ -1,0 +1,71 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+    font-family: Gotham Rounded, sans-serif;
+    font-weight: normal;
+  }
+  
+  body {
+    padding: 0;
+    margin: 0;
+    /* Deep Navy to Midnight Blue Gradient */
+    background: linear-gradient(to right, #001f3f, #003366);
+  }
+  
+  .calculator-grid {
+    display: grid;
+    justify-content: center;
+    align-content: center;
+    min-height: 100vh;
+    grid-template-columns: repeat(4, 100px);
+    grid-template-rows: minmax(120px, auto) repeat(5, 100px);
+  }
+  
+  .calculator-grid > button {
+    cursor: pointer;
+    font-size: 2rem;
+    /* Gold Border */
+    border: 1px solid #D4AF37;
+    outline: none;
+    /* Semi-transparent Dark Blue for glass effect */
+    background-color: rgba(0, 31, 63, 0.8);
+    /* Gold Text */
+    color: #D4AF37;
+    transition: 0.2s;
+  }
+  
+  .calculator-grid > button:hover {
+    /* Brighter Gold on Hover */
+    background-color: #D4AF37;
+    color: #001f3f;
+  }
+  
+  .span-two {
+    grid-column: span 2;
+  }
+  
+  .output {
+    grid-column: 1 / -1;
+    /* Darker background for the screen */
+    background-color: rgba(0, 0, 0, 0.85);
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-around;
+    flex-direction: column;
+    padding: 10px;
+    word-wrap: break-word;
+    word-break: break-all;
+    border: 1px solid #D4AF37;
+    border-bottom: none;
+  }
+  
+  .output .previous-operand {
+    /* Muted Gold/Tan */
+    color: rgba(212, 175, 55, 0.6);
+    font-size: 1.5rem;
+  }
+  
+  .output .current-operand {
+    /* Bright Metallic Gold */
+    color: #FFD700;
+    font-size: 2.5rem;
+  }
